@@ -135,8 +135,8 @@ The minified UMD bundle is also what `unpkg` and `jsdelivr` serve:
 
 ### Fill worker
 
-The fill-worker entry (used for flood filling outside the main drawing
-module) is exposed separately, as ESM or CommonJS:
+The fill-worker entry (used for flood filling outside the main drawing module)
+is exposed separately:
 
 ```js
 import FillWorker from 'drerer/fill'
@@ -149,15 +149,18 @@ const FillWorker = require('drerer/fill')
 Pass it to the `Atrament` constructor via the `fill` option.
 
 ### pre-built JS
+
 This package exposes minified JS files too. Copy them to a location that is
 accessible to your web server, then link to them in HTML.
 
 #### copy
+
 ```sh
 cp ./node_modules/drerer/dist/drerer.umd.min.js ./public
 ```
 
 #### HTML
+
 ```html
 <script type="module" src="./drerer.umd.min.js"></script>
 ```
