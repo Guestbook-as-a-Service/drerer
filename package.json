@@ -55,6 +55,7 @@
     "postversion": "git push --follow-tags && npm publish",
     "prepublishOnly": "npm run build"
   },
+  "dependencies": {},
   "devDependencies": {
     "@preact/preset-vite": "^2.10.5",
     "@substrate-system/debug": "^0.9.64",
@@ -89,6 +90,6 @@
     "type": "git",
     "url": "git+https://github.com/nichoth/drerer.git"
   },
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "author": "nichoth <nichoth@nichoth.com> (https://nichoth.com)"
 }
