@@ -6,7 +6,14 @@ import fill from '../src/fill/worker.js?worker'
 import { setRecorded, playRecorded } from './recording.js'
 import colorPicker from './color-picker.js'
 import Debug from '@substrate-system/debug'
-const log = Debug(import.meta.env.DEV)
+
+if (import.meta.env.MODE === 'staging' || import.meta.env.DEV) {
+    localStorage.setItem('DEBUG', 'drerer')
+} else {
+    localStorage.removeItem('DEBUG')
+}
+
+const log = Debug('drerer')
 
 // first, we need to set up the canvas
 const canvas = document.getElementById('sketcher') as HTMLCanvasElement
